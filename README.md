@@ -30,18 +30,6 @@ A RESTful API for managing books, built using Node.js, Express.js, MongoDB, and 
 git clone YOUR_REPOSITORY_URL
 ```
 
-2. Install dependencies:
-
-```bash
-npm install
-```
-
-
-4. Run the project:
-
-```bash
-npm run dev
-```
 
 ## API Endpoints
 
