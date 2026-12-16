@@ -22,13 +22,6 @@ A RESTful API for managing books, built using Node.js, Express.js, MongoDB, and 
 - Mongoose
 - Postman
 
-## Installation
-
-1. Clone the repository:
-
-```bash
-git clone YOUR_REPOSITORY_URL
-```
 
 
 ## API Endpoints
