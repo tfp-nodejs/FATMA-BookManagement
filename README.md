@@ -36,12 +36,6 @@ git clone YOUR_REPOSITORY_URL
 npm install
 ```
 
-3. Create a `.env` file:
-
-```env
-PORT=5000
-MONGO_URI=mongodb://127.0.0.1:27017/book_management
-```
 
 4. Run the project:
 
@@ -60,6 +54,4 @@ npm run dev
 | PUT | /api/books/:id | Replace book |
 | DELETE | /api/books/:id | Delete book |
 
-## Author
 
-Computer Engineering Student
